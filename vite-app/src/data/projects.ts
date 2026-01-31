@@ -1,0 +1,98 @@
+import type { Project } from "../types/project";
+
+export const projects: Project[] = [
+  {
+    id: "1",
+    title: "AC Milan App",
+    description: "Official mobile app for Milan fans with exclusive content and real-time statistics.",
+    category: "mobile-app",
+    tags: ["React Native", "Sports", "Fan Engagement"],
+    status: "completed",
+    year: 2024,
+    client: "AC Milan",
+  },
+  {
+    id: "2",
+    title: "Banca Mediolanum Platform",
+    description: "Digital platform for wealth management with an intuitive interface.",
+    category: "fintech",
+    tags: ["React", "TypeScript", "Security"],
+    status: "completed",
+    year: 2023,
+    client: "Banca Mediolanum",
+  },
+  {
+    id: "3",
+    title: "E-Commerce Fashion Hub",
+    description: "E-commerce platform for fashion brands with advanced inventory management.",
+    category: "e-commerce",
+    tags: ["Next.js", "Shopify", "Headless CMS"],
+    status: "completed",
+    year: 2024,
+    client: "Fashion Brand",
+  },
+  {
+    id: "4",
+    title: "Healthcare Portal",
+    description: "Portal for appointment management and digital medical records.",
+    category: "healthcare",
+    tags: ["React", "Node.js", "HIPAA Compliant"],
+    status: "in-progress",
+    year: 2024,
+    client: "Clinica Privata",
+  },
+  {
+    id: "5",
+    title: "Corporate Dashboard",
+    description: "Analytics dashboard for real-time business KPI monitoring.",
+    category: "web-app",
+    tags: ["React", "D3.js", "Real-time"],
+    status: "completed",
+    year: 2023,
+    client: "Enterprise Corp",
+  },
+  {
+    id: "6",
+    title: "Fintech Trading App",
+    description: "Mobile trading application with integrated market analysis.",
+    category: "fintech",
+    tags: ["React Native", "WebSocket", "Charts"],
+    status: "in-progress",
+    year: 2024,
+    client: "Trading Company",
+  },
+  {
+    id: "7",
+    title: "Restaurant Booking System",
+    description: "Online booking system for restaurant chains.",
+    category: "web-app",
+    tags: ["Vue.js", "Node.js", "PostgreSQL"],
+    status: "completed",
+    year: 2022,
+    client: "Restaurant Chain",
+  },
+  {
+    id: "8",
+    title: "Telemedicine Platform",
+    description: "Platform for online medical consultations with integrated video calls.",
+    category: "healthcare",
+    tags: ["React", "WebRTC", "GDPR"],
+    status: "planned",
+    year: 2025,
+    client: "Health Startup",
+  },
+];
+
+export const categories = [
+  { value: "web-app", label: "Web App" },
+  { value: "mobile-app", label: "Mobile App" },
+  { value: "e-commerce", label: "E-Commerce" },
+  { value: "fintech", label: "Fintech" },
+  { value: "healthcare", label: "Healthcare" },
+] as const;
+
+export const statuses = [
+  { value: "completed", label: "Completed" },
+  { value: "in-progress", label: "In Progress" },
+  { value: "planned", label: "Planned" },
+] as const;
